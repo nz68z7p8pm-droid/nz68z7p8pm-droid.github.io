@@ -93,7 +93,7 @@ def build_og(serif, sans):
 
     # 하단 정보
     draw.text((94, 466), "짙음 아카이브 · 떡국 꾸미기 · 케이크 꾸미기", font=sans(28), fill=GOLD_DEEP, anchor="la", stroke_width=1, stroke_fill=GOLD_DEEP)
-    draw.text((94, 520), "세 곳의 공간 — 블로그 글 61편 요약 · 꾸미기 앱 2종", font=sans(24), fill=INK2, anchor="la")
+    draw.text((94, 520), "세 곳의 공간 — 블로그 글 65편 요약 · 꾸미기 앱 2종", font=sans(24), fill=INK2, anchor="la")
     draw.text((W - 90, 522), "짙음 · 글내음", font=serif(26), fill=GOLD_DEEP, anchor="ra")
 
     out = os.path.join(ROOT, "og-cover.png")
